@@ -1,0 +1,10 @@
+OK    Lemma 1, F1: mixed derivative equals -g''(s-t) with g' = 4Pu/(u^4-P^2)
+OK    Lemma 1, F2: mixed derivative equals -4st/(s^2+t^2-q)^2
+OK    Lemma 1: F1 and F2 (P, q as variables) do not factor over the rationals
+OK    Lemma 1: F2 does not factor for q = 0, 1, 4, 5
+OK    control reject: F1 with P = 0 factors and its mixed derivative vanishes
+OK    inequality (6): smallest slack 0 >= 0
+OK    Lemma 2 and (2), (3): 556 centres in 60 random sets, 0 failures (term 2k needed 5 times)
+OK    section 7: 3n - 11 s0 >= 0 on the grid, with equality at q = P, u = 0
+OK    control reject: with q(N+e) >= 1.9 P^2 only, 3n - 11 s0 becomes negative
+time 0.7s, failures 0

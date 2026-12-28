@@ -1,0 +1,15 @@
+OK    n=7 N=1205 P=1261382249: concyclic 4-subsets=0, max distinct distances=5 (claimed at most 5)
+OK    n=11 N=1034 P=1737388427: concyclic 4-subsets=0, max distinct distances=8 (claimed at most 8)
+OK    n=14 N=1338 P=1203155039: concyclic 4-subsets=0, max distinct distances=10 (claimed at most 10)
+OK    n=18 N=1391 P=1079086807: concyclic 4-subsets=0, max distinct distances=13 (claimed at most 13)
+OK    n=21 N=1585 P=1361099449: concyclic 4-subsets=0, max distinct distances=16 (claimed at most 16)
+OK    n=25 N=3853 P=1947322177: concyclic 4-subsets=0, max distinct distances=18 (claimed at most 18)
+OK    n=29 N=4408 P=1185088507: concyclic 4-subsets=0, max distinct distances=21 (claimed at most 21)
+OK    n=36 N=7247 P=2071301783: concyclic 4-subsets=0, max distinct distances=26 (claimed at most 26)
+OK    n=40 N=9508 P=2017988941: concyclic 4-subsets=0, max distinct distances=29 (claimed at most 29)
+OK    n=47 N=14267 P=1726394689: concyclic 4-subsets=0, max distinct distances=34 (claimed at most 34)
+OK    n=58 N=23627 P=1150794571: concyclic 4-subsets=0, max distinct distances=42 (claimed at most 42)
+OK    control reject: a symmetric pair on the upper row: concyclic 4-subsets=6
+OK    control reject: first block shifted by one: max=27 > 26
+OK    control accept: two perpendicular lines n=25: concyclic 4-subsets=0, max=18
+time 0.3s, failures 0

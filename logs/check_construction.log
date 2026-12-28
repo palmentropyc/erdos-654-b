@@ -1,0 +1,7 @@
+OK    n=7..400: n points, max distinct distances <= ceil((8n-2)/11) (equal for 394 of 394)
+OK    n=7..60: concyclic 4-subsets=0
+OK    control accept: two perpendicular lines n=25 max=18 concyclic=0
+OK    example n=46: max=33 (Theorem C gives 34), concyclic=0
+OK    control reject: a symmetric pair on y=1 gives 6 concyclic 4-subsets
+OK    control reject: first block shifted by one gives max=27 > 26
+time 35.3s, failures 0
